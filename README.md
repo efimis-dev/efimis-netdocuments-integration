@@ -1,33 +1,33 @@
 
-# Reference Application: Practice Evolve Prime and NetDocuments Integration
+# Reference Application: Efimis and NetDocuments Integration
 
 ## Overview
 
-This application serves as a **reference integration** between **Practice Evolve Prime** (a web application for legal accounts management) and **NetDocuments** (a document management system). It demonstrates key capabilities for reacting to events in Prime and interacting with NetDocuments to update entities and manage document uploads.
+This application serves as a **reference integration** between **Efimis** (a web application for legal accounts management) and **NetDocuments** (a document management system). It demonstrates key capabilities for reacting to events in Efimis and interacting with NetDocuments to update entities and manage document uploads.
 
 ---
 
 ## Features
 
 ### Webhook Management
-- Registering webhooks for events occurring in Prime.
+- Registering webhooks for events occurring in Efimis.
 - Handling received webhook messages.
 
 ### API Interaction
-- Fetching client, matter and document data from Prime's API.
+- Fetching client, matter and document data from Efmis' API.
 
 ### Tenant Configuration
 - Enabling a single application instance to handle multiple tenants at once.
 
 ### Integration with NetDocuments
-- Uploading documents triggered by Prime events to NetDocuments.
+- Uploading documents triggered by Efimis events to NetDocuments.
 - Synchronizing entity updates across systems.
 
 ---
 
 ## Requirements
 
-- **Practice Evolve Prime API access**: Ensure your Prime instance has webhooks and API features enabled.
+- **Efimis API access**: Ensure your Efimis instance has webhooks and API features enabled.
 - **NetDocuments API credentials**: Obtain valid API keys and configuration for NetDocuments.
 
 ---
@@ -36,13 +36,13 @@ This application serves as a **reference integration** between **Practice Evolve
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/practiceevolve/prime-netdocuments-integration
+   git clone https://github.com/efimis-dev/efimis-netdocuments-integration
    ```
 
 2. **Configure Dev Environment**
-   - Edit appsettings.development.json with values specific to your Prime and NetDocuments dev systems.
+   - Edit appsettings.development.json with values specific to your Efimis and NetDocuments dev systems.
 	- Settings are documented in appsettings.json.
-	- Base Prime settings are at the top level of the config file.
+	- Base Efimis settings are at the top level of the config file.
 	- Tenant-specific details are in the 'Tenants' array.
 
 3. **Run the Application**
@@ -54,7 +54,7 @@ This application serves as a **reference integration** between **Practice Evolve
 ---
 
 ## Usage
-1. Run app with and observe webhooks being registered in Prime.
-2. Open Prime and Create/Modify Clients and Matters and add documents to Matters.
-3. Observe webhook callbacks into PrimeController and commands invoked on Prime Api and NetDocuments.
+1. Run app with and observe webhooks being registered in Efimis.
+2. Open Efimis and Create/Modify Clients and Matters and add documents to Matters.
+3. Observe webhook callbacks into PrimeController and commands invoked on Efimis Api and NetDocuments.
 4. Open NetDocuments browser and observe documents that have been added to your cabinet with correct Client and Matter attributes.
